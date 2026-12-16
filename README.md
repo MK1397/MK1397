@@ -1,6 +1,69 @@
 ## Hi there 👋 I am Manya Kalra
 # 💫 About Me:
-🔭 I’m currently working on- Improving my protein database and doing fun little projects on the side<br>👯 I’m looking to collaborate on- Any fun little projects which can be biology related or maybe not i am open to new ideas.<br>🤝 I’m looking for help with- new code learning journey and how to navigate both biology and tech<br>🌱 I’m currently learning- i am currently studying btech in biotechnolgy and am learning basic database structures,AI Learning and Software enginnering on my own<br>💬 Ask me about- Anything related to biology though i know tech as well<br>⚡ Fun fact- I believe AI wont take my job (JK it will)
+# Hi, I'm Manya Kalra 👋
+
+### Biotechnology × Computer Science × Data Science
+
+*Decoding biology, one line of code at a time.*
+
+I'm a Biotechnology undergraduate specialising in Computational Biology and Drug Discovery, with a minor in Computer Science.
+
+My interests lie at the intersection of biological research, scientific software development, artificial intelligence and data-driven discovery.
+
+## 🔬 Research Interests
+
+- Computational Biology & Bioinformatics
+- Scientific Software Engineering
+- Systems Biology & Network Modelling
+- Genomics & Proteomics
+- AI/ML in Drug Discovery
+- Biological Data Science
+
+## 🧬 Featured Projects
+
+### ProteoPipe
+A Python-based proteomics extraction and analysis platform designed to simplify biological sequence data processing.
+
+### Project SHODH
+Computational modelling of biological pathways using Boolean networks, with a focus on Parkinson's disease.
+
+### CRISPR Target Shooter
+An interactive educational simulation exploring CRISPR-Cas9 gene editing and off-target mutations.
+
+### Fermentation Yield Prediction
+A machine learning model for predicting recombinant protein yield using fermentation parameters.
+
+## 🧪 Research Experience
+
+**Microbiome Informatics Lab, IIIT Delhi**
+
+- Gut microbiome research
+- Microbe–metabolite association networks
+- Scientific literature review
+- Biological data curation
+
+## 💻 Technical Toolbox
+
+**Programming:** Python, R, C, C++, TypeScript, HTML
+
+**Bioinformatics:** Biopython, Proteomics, Biological Databases, Network Modelling
+
+**Data Science:** Machine Learning, Pandas, NumPy, scikit-learn
+
+**Development:** Git, GitHub, SQL, Firebase, Node.js
+
+## 🌱 Currently Exploring
+
+- Scientific software development
+- Reproducible computational research
+- Multi-omics data analysis
+- Machine learning for biological systems
+
+## 🤝 Let's Connect
+
+Open to research collaborations, bioinformatics internships and scientific software development opportunities.
+
+*Biology provides the questions. Code helps me find the answers.*
 
 
 ## 🌐 Socials:
