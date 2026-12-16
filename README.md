@@ -1,6 +1,6 @@
 ## Hi there 👋 I am Manya Kalra
 # 💫 About Me:
-# Hi, I'm Manya Kalra 👋
+
 
 ### Biotechnology × Computer Science × Data Science
 
